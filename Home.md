@@ -105,6 +105,43 @@ This model used mechanism to detect color and sort items through image processin
 https://nevonprojects.com/wp-content/uploads/2017/11/IOT-Color-Based-Object-Sorting-Machine-Blocksmall.jpg
 https://nevonprojects.com/wp-content/uploads/2017/11/IOT-Color-Based-Object-Sorting-Machine-Block.png
 
+# Recent information
+Sl.no|Components or parts used|Mechanism or working principle identified|Links|
+|---|------|---|----|
+|1|TCS230 TCS3200 Color Sensor|This is a simple color sensor using Arduino Uno R3 and TCS3200 color sensor module.|https://en.wikipedia.org/wiki/Microcontroller|
+|2|Ardiuno nano|It is a Microcontroller board developed by Arduino.cc and based on Atmega328p / Atmega168.|https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html|
+|3|Breadboard and Jump Wires|A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end|http://wiring.org.co/learning/tutorials/breadboard/|
+|4|Servo Motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.|https://en.wikipedia.org/wiki/Servomotor|
+    
+# Direct solution 
+All we need for this Arduino project is one color sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solid works 3D modeling software I made the design of the color sorter and here’s its working principle:
+
+Color Sorting Machine Arduino Project Solidworks Model
+
+Initially, the colored skittles which are held in the charger drop into the platform attached on the top servo motor.
+Then the servo motor rotates and brings the skittle to the color sensor which detects its color.
+After that the bottom servo motor rotates to the particular position and then the top servo motor rotates again till the skittle drop into the guide rail.
+Here you can download the 3D model, as well as, the drawings with all dimensions needed for building this Arduino project.
+
+![](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorter-Fiberboard-parts.jpg)
+
+Once I got all the parts ready, I started assembling them. First I assembled the outer parts using a glue gun.
+
+![](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorter-Assembling.jpg)
+
+Then using all-purpose glue I glued the two servo motors on their platforms and attached them to the assembly.
+After that again using a glue I attached the guide rail on the bottom servo motor as well as the support and the platform needed for the top servo motor.
+
+![](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorting-Machine-Servo-Motors.jpg)
+
+Next, I inserted a switch and a power jack for powering the Arduino with a 5V adapter and on the third platform I inserted the color sensor.
+
+![](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorting-Machine-TCS3200-Color-Sensor.jpg)
+
+I connected the components together according to the following circuit schematics
+
+![](https://howtomechatronics.com/wp-content/uploads/2016/07/Arduino-Color-Sorting-Machine-Circuit-Schematic.png)
+
 #               SORTING MACHINE
 
 # THE SOURCES SEARCHED FOR COLLECTING THE INFORMATION
@@ -153,11 +190,4 @@ TOMRA'S FOOD SORTING EQUIPMENT: SMART INVESTMENTS
 
 The Blizzard free fall pulsed LED camera sorting machine is the most ideal and cost-effective optical food sorting machine for the IQF (frozen) vegetable and fruit processing industry.
 [Blizzard sorting machine](https://www.tomra.com/en/sorting/food/sorting-equipment/blizzard)![Blizzard sorting maechine](https://www.tomra.com/-/media/images/sorting-solutions/food/sorting-equipment/blizzard/blizzard.ashx?&h=366&hash=5DDE7129B784A4CF2FD7317D200C605730674ED8) [video1](https://youtu.be/2AIPDtMjyIo)  [Raspberry crumble sorting](https://youtu.be/yIn3kdqgSRo)
-
-Sl.no|Components or parts used|Mechanism or working principle identified|Links|
-|---|------|---|----|
-|1|TCS230 TCS3200 Color Sensor|This is a simple color sensor using Arduino Uno R3 and TCS3200 color sensor module.|
-    
-
-
 
