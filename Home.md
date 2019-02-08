@@ -46,8 +46,8 @@ TOMRA'S FOOD SORTING EQUIPMENT: SMART INVESTMENTS
 
 The Blizzard free fall pulsed LED camera sorting machine is the most ideal and cost-effective optical food sorting machine for the IQF (frozen) vegetable and fruit processing industry.
 [Blizzard sorting machine](https://www.tomra.com/en/sorting/food/sorting-equipment/blizzard)![Blizzard sorting maechine](https://www.tomra.com/-/media/images/sorting-solutions/food/sorting-equipment/blizzard/blizzard.ashx?&h=366&hash=5DDE7129B784A4CF2FD7317D200C605730674ED8) [video1](https://youtu.be/2AIPDtMjyIo)  [Raspberry crumble sorting](https://youtu.be/yIn3kdqgSRo)
-### DIY PROJECTS
-## 1. GEMS SORTING MACHINE
+# DIY PROJECTS
+### 1. GEMS SORTING MACHINE
  This DIY project is made to separate gems of different colors in different containers. All we need for this Aurdino project is one color sensor (TCS3200) and two hobbyist servo motors.
 Working principle:
 •	Initially, the colored skittles which are held in the charger drop into the platform attached on the top servo motor.
@@ -56,7 +56,7 @@ Working principle:
 
 https://howtomechatronics.com/wp-content/uploads/2016/07/Arduino-Color-Sorter-Project.jpg
 
-##2. IOT color based sorting machine.
+### 2. IOT color based sorting machine.
 This model used mechanism to detect color and sort items through image processing. The system uses raspberry pi connected to a controller circuit to achieve this task. The controller circuit consists of a camera attached to it that detects color of a small object in front of it. A motor is used to feed an object to the camera chamber. As soon is the color is detected a signal is sent to the sorter mechanism which uses a motor to position the sorting tube towards respective section. A feeder is then used to push the object towards the tubs so that it gets sorted and next object is pulled in by the feeder. The action details are sent to the IOT server using iotgecko platform to keep track of the number of objects sorted in each section. Thus we achieve a completely automated IOT based sorting system.
 https://nevonprojects.com/wp-content/uploads/2017/11/IOT-Color-Based-Object-Sorting-Machine-Blocksmall.jpg
 https://nevonprojects.com/wp-content/uploads/2017/11/IOT-Color-Based-Object-Sorting-Machine-Block.png
