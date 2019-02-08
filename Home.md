@@ -66,10 +66,7 @@ https://nevonprojects.com/wp-content/uploads/2017/11/IOT-Color-Based-Object-Sort
    ### A. Microcontroller
   ![Microcontroller](https://www.microchip.com/images/default-source/design-centers/microcontrollers/180216-mcu32-photo-atsama5d27-som1-ek1-front-transparent.png)
            
-The ATmega328 is a low-power CMOS 8-bit microcontroller based on the AVR enhanced RISC architecture.By executing powerful instructions in a single clock cycle,the Atmega 328 achieves throughputs approaching 1 MIPS per MHz allowing the system designer to optimize power consumption versus processing speed.The AVR core combines a rich instruction set with 32 general purpose working registers. All the 32 registers are directly connected to the Arithmetic Logic Unit(ALU),allowing two independent registers to be accessed in one single instruction executed in one clock cycle. The resulting architecture is more code efficient while achieving throughputs up to ten times faster than conventional CISC microcontrollers. The Atmega 328 provides the following features: 4K/8Kbytes of In-System Programmable Flash with Read-While-Write capabilities,
-256/512/512/1Kbytes EEPROM, 512/1K/1K/2Kbytes SRAM, 23 general purpose I/O lines, 32 general purpose working registers, three flexible Timer/Counters with compare modes,internal and external interrupts, a serial programmable USART, a byte-
-oriented 2-wire Serial Interface, an SPI serial port, a 6-channel 10-bit ADC (8 channels in TQFP and QFN/MLF packages), a programmable Watchdog Timer with internal Oscillator, and five software selectable power saving modes. This allows very fast start-up combined with low power consumption.The 16 MHz Crystal Oscillator module is designed to handle off-chip crystals that have a frequency of 16 MHz. The crystal oscillator output is fed to the System. As an alternative to using a 
-crystal, you can use an externally generated 16 MHz clock source as input tothe on-chip 16 MHz oscillator.
+The ATmega328 is a low-power CMOS 8-bit microcontroller based on the AVR enhanced RISC architecture.By executing powerful instructions in a single clock cycle,the Atmega 328 achieves throughputs approaching 1 MIPS per MHz allowing the system designer to optimize power consumption versus processing speed. The AVR core combines a rich instruction set with 32 general purpose working registers. All the 32 registers are directly connected to the Arithmetic Logic Unit(ALU),allowing two independent registers to be accessed in one single instruction executed in one clock cycle. The Atmega 328 allows very fast start-up combined with low power consumption. The 16 MHz Crystal Oscillator module is designed to handle off-chip crystals that have a frequency of 16 MHz. The crystal oscillator output is fed to the System. As an alternative to using a crystal, you can use an externally generated 16 MHz clock source as input to the on-chip 16 MHz oscillator.
 
 ###  B. Camera
  _![Camera](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwX9RJSip59csf-Y2S9lZl9zs5Srcgl-6vRcHXDRuuYfiHlv4q)_
@@ -96,24 +93,16 @@ The camera used in this case is Logitech PN 960-000748 whose technical specifica
 ### C. Arduino:
  ![Ardiuno](https://cdn-reichelt.de/bilder/web/xxl_ws/B300/ARDUINO_MEGA_A01.png)
 
-Arduino is a tool for making computers that can sense and control more of the physical world than your desktop computer. It's an open-source physical computing platform based on a simple  Automation Of Object Sorting System Using Pick & Place Robotic Arm & Image Processing Proceedings of 3rd IRAJ International Conference, 5th January 2014, Mumbai, India. ISBN: 978-93-82702-51-158 microcontroller board, and a development environment for writing software for the board. Arduino can be used to develop interactive objects, taking inputs from a variety of switches or sensors,and controlling a variety of lights, motors, and other physical outputs. Arduino projects can be standalone, or they can be communicating with software running on your computer (e.g. Flash, Processing, MaxMSP.) The boards can be assembled by hand or purchased preassembled; the open-source IDE can be downloaded for free. The Arduino programming language is an implementation of Wiring, a similar physical computing platform, which is based on the Processing multimedia programming environment. An Arduino board consists of an 8-bit Atmel AVR microcontroller with complementary components to facilitate programming and incorporation into other circuits. An important aspect of the Arduino is the standard way that connectors are exposed, allowing the CPU board to be connected to a variety of interchangeable add-on modules (known as shields). Most boards include a 5 volt linear regulator and a 16 MHz crystal oscillator. The Arduino board exposes most of the microcontroller's I/O pins for use by other circuits. There are many other microcontrollers and microcontroller platforms available for physical computing. Arduino also simplifies the process of working with microcontrollers, but it offers some advantage for teachers, students, and interested amateurs over other systems:
- 
- Inexpensive -The least expensive version of the Arduino module can be assembled by hand. 
+Arduino is a tool for making computers that can sense and control more of the physical world than your desktop computer. Arduino can be used to develop interactive objects, taking inputs from a variety of switches or sensors,and controlling a variety of lights, motors, and other physical outputs. The Arduino programming language is an implementation of Wiring, a similar physical computing platform, which is based on the Processing multimedia programming environment. An Arduino board consists of an 8-bit Atmel AVR microcontroller with complementary components to facilitate programming and incorporation into other circuits. An important aspect of the Arduino is the standard way that connectors are exposed, allowing the CPU board to be connected to a variety of interchangeable add-on modules (known as shields). Arduino also simplifies the process of working with microcontrollers, but it offers some advantage for teachers, students, and interested amateurs over other systems:
+ Inexpensive -The least expensive version of the Arduino module can be assembled by hand.
+ Cross-platform - The Arduino software runs on Windows, Macintosh OSX, and Linux operating systems.
+ Simple, clear programming.
+ Open source and extensible software- The Arduino software is published as open source tools, available for extension by experienced programmer.
+ Open source and extensible hardware - The Arduino is based on Atmel's ATMEGA8 and ATMEGA168 microcontrollers. There are a great many Arduino-compatible and Arduino-derived boards.
 
- Cross-platform - The Arduino software runs on Windows, Macintosh OSX, and Linux operating systems.
-
- Simple, clear programming.
-
- Open source and extensible software- The Arduino software is published as open source tools, available for extension by
-experienced programmer.
-
- Open source and extensible hardware - The Arduino is based on Atmel's ATMEGA8 and ATMEGA168 microcontrollers. There are a great many Arduino-compatible and Arduino-derived boards.
 
   _![Ardiuno kit](https://cdn2.bigcommerce.com/server800/a8995/products/973/images/3609/Ultimate_Arduino_and_Raspberry_Pi_3_Kit__56697.1479498867.1280.1280.png?c=2)
 
-Some are functionally equivalent to an Arduino and may be used interchangeably. Many are the basic Arduino with the addition of commonplace output drivers, often for use in school-level education to simplify the construction of buggies and small robots. Others are electrically equivalent but change the form factor, sometimes permitting the continued use of
-Shields, sometimes not. Some variants even use completely different processors, with varying levels
-of compatibility.
 
 ### D.Servo motor
 
@@ -124,6 +113,17 @@ Servos are DC motors with built in gearing and feedback control loop circuitry. 
 The conveyor motor receives power from battery. A conveyor belt consists of two or more pulleys, with a continuous loop of material - the conveyor belt - that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler. Conveyor frames are supplied with either butting plate (standard) or hook and bar attachments to secure each segment together. Heavy duty rollers are supplied with shafts.
 
 ![Conveyor belt](https://5.imimg.com/data5/FN/KA/MY-4139755/conveyor-belt-500x500.jpg)
+***
+
+### INFORMATION COLLECTED BY VARIOUS SOURCES
+
+Sl.no|Components or parts used|Mechanism or working principle identified|Links|
+|---|------|---|----|
+|1|TCS230 TCS3200 Color Sensor|This is a simple color sensor using Arduino Uno R3 and TCS3200 color sensor module.|https://en.wikipedia.org/wiki/Microcontroller|
+|2|Ardiuno nano|It is a Microcontroller board developed by Arduino.cc and based on Atmega328p / Atmega168.|https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html|
+|3|Breadboard and Jump Wires|A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end|http://wiring.org.co/learning/tutorials/breadboard/|
+|4|Servo Motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.|https://en.wikipedia.org/wiki/Servomotor|
+    
 
 
 **REFERENCES**
@@ -145,42 +145,6 @@ radiation work”, Vol. 56, No. 10, pp. 365- 368, 2007, Industrial. Engineering.
 [7] www.pdfgenicom/indiamart.com/sorting machine
 
 
-# Recent information
-Sl.no|Components or parts used|Mechanism or working principle identified|Links|
-|---|------|---|----|
-|1|TCS230 TCS3200 Color Sensor|This is a simple color sensor using Arduino Uno R3 and TCS3200 color sensor module.|https://en.wikipedia.org/wiki/Microcontroller|
-|2|Ardiuno nano|It is a Microcontroller board developed by Arduino.cc and based on Atmega328p / Atmega168.|https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html|
-|3|Breadboard and Jump Wires|A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end|http://wiring.org.co/learning/tutorials/breadboard/|
-|4|Servo Motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.|https://en.wikipedia.org/wiki/Servomotor|
-    
-# Direct solution 
-All we need for this Arduino project is one color sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solid works 3D modeling software I made the design of the color sorter and here’s its working principle:
-
-Color Sorting Machine Arduino Project Solidworks Model
-
-Initially, the colored skittles which are held in the charger drop into the platform attached on the top servo motor.
-Then the servo motor rotates and brings the skittle to the color sensor which detects its color.
-After that the bottom servo motor rotates to the particular position and then the top servo motor rotates again till the skittle drop into the guide rail.
-Here you can download the 3D model, as well as, the drawings with all dimensions needed for building this Arduino project.
-
-![](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorter-Fiberboard-parts.jpg)
-
-Once I got all the parts ready, I started assembling them. First I assembled the outer parts using a glue gun.
-
-![](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorter-Assembling.jpg)
-
-Then using all-purpose glue I glued the two servo motors on their platforms and attached them to the assembly.
-After that again using a glue I attached the guide rail on the bottom servo motor as well as the support and the platform needed for the top servo motor.
-
-![](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorting-Machine-Servo-Motors.jpg)
-
-Next, I inserted a switch and a power jack for powering the Arduino with a 5V adapter and on the third platform I inserted the color sensor.
-
-![](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorting-Machine-TCS3200-Color-Sensor.jpg)
-
-I connected the components together according to the following circuit schematics
-
-![](https://howtomechatronics.com/wp-content/uploads/2016/07/Arduino-Color-Sorting-Machine-Circuit-Schematic.png)
 
 
 
