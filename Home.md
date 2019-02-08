@@ -113,6 +113,24 @@ Servos are DC motors with built in gearing and feedback control loop circuitry. 
 The conveyor motor receives power from battery. A conveyor belt consists of two or more pulleys, with a continuous loop of material - the conveyor belt - that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler. Conveyor frames are supplied with either butting plate (standard) or hook and bar attachments to secure each segment together. Heavy duty rollers are supplied with shafts.
 
 ![Conveyor belt](https://5.imimg.com/data5/FN/KA/MY-4139755/conveyor-belt-500x500.jpg)
+
+### F. Color Sensor
+
+This present reality hues are comprehended by the Arduino by
+interfacing the shading sensor with our Arduino. The shading
+sensor utilizes a TCS3200D at its heart and they can be
+digitally interfaced with the Arduino and the shading that is
+before the sensor is been recognized by the Arduino by a
+reasonable calculation that is utilized for distinguishing the
+hues.
+Essentially hues are said that it frames from three guardian
+parts as "RBG" feeling abnormal??? It's only Red Blue and
+Green, the a huge number of hues that design the world is
+fundamentally the blend of the three. The measure of the parts
+that are stirred up to frame any unmistakable shading has these
+hues at its center to shape the charming shading that draws in
+more than the center hues.
+
 ***
 
 ### INFORMATION COLLECTED BY VARIOUS SOURCES
@@ -128,21 +146,34 @@ Sl.no|Components or parts used|Mechanism or working principle identified|Links|
 
 **REFERENCES**
 
-[1] AlessandroGolfarelli, RossanoCodeluppi and Marco Tartagni, “A Self-Learning Multi-Sensing Selection
-Process: Measuring Objects One by One by”,ARCES – LYRAS LAB University of Bologna, Campus of Forlì, 1- 4244-1262-5/07/5.00 ©2007 IEEE, IEEE SENSORS 2007 Conference.__
 
-[2] Sahu, S., Lenka, P.; Kumari, S.; Sahu, K.B.; Mallick, B.; “Design a colour sensor: Application to robot handling
-radiation work”, Vol. 56, No. 10, pp. 365- 368, 2007, Industrial. Engineering.
+[1] www.google.com/microepsilon.com/catcolorsensor—e
 
-[3] www.google.com/microepsilon.com/catcolorsensor—e
+[2] www.shortcourse.com/www.sensors.com/optical/imagesens
 
-[4] www.shortcourse.com/www.sensors.com/optical/imagesens ors
 
-[5] wwwgoogle.com/wisegeek.com/whatis optical__sensors.htmwww.google.com/osa.org/sensors
 
-[6] www.pdfgenicom/compacsort.com/sorters
+[3] www.google.com/wisegeek.com/whatisoptical__sensors
 
-[7] www.pdfgenicom/indiamart.com/sorting machine
+[4] www.pdfgenicom/compacsort.com/sorters
+
+[5] www.pdfgenicom/indiamart.com/sorting
+
+[6] www.google.com/ATMEGA
+
+[7] www.google.com/zimbio.com/clip-base
+
+[8] www.google.com/pdfsb.com/smps
+
+[9] www.google.com/pdfgeni.com/vermnlstweb.nl
+
+[10] www.google.com/arduino.cc/main/software
+
+[11] www.google.com/eyantra.org/home/project
+
+[12] www.pdfgeni.com/servo-tutorial
+
+
 
 
 
